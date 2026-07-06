@@ -188,7 +188,7 @@ const GymindShowcase = () => {
                         </motion.a>
 
                         <motion.a 
-                            href="https://forgehub-api.onrender.com" 
+                            href="https://forgehub-api.onrender.com/swagger/index.html" 
                             target="_blank" 
                             rel="noopener noreferrer" 
                             className="gymind-link-card glass-card"
