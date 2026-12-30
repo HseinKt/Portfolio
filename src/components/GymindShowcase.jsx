@@ -154,7 +154,7 @@ const GymindShowcase = () => {
 
                     <div className="gymind-links-grid">
                         <motion.a 
-                            href="https://expo.dev/preview/update/expo-go?projectId=8d10bd47-947e-431f-bc70-727a9a0042d5&group=a635c202-123f-488f-abe2-b6d0f3024a5d" 
+                            href="https://gymind-mobile-web.netlify.app/login" 
                             target="_blank" 
                             rel="noopener noreferrer" 
                             className="gymind-link-card glass-card"
@@ -171,7 +171,7 @@ const GymindShowcase = () => {
                         </motion.a>
 
                         <motion.a 
-                            href="https://forgehu-admin.netlify.app" 
+                            href="https://gymind-admin.netlify.app/login" 
                             target="_blank" 
                             rel="noopener noreferrer" 
                             className="gymind-link-card glass-card"
@@ -188,7 +188,7 @@ const GymindShowcase = () => {
                         </motion.a>
 
                         <motion.a 
-                            href="https://forgehub-api.onrender.com/swagger/index.html" 
+                            href="https://gymind-api.onrender.com/swagger/index.html" 
                             target="_blank" 
                             rel="noopener noreferrer" 
                             className="gymind-link-card glass-card"
@@ -205,7 +205,7 @@ const GymindShowcase = () => {
                         </motion.a>
 
                         <motion.a 
-                            href="https://github.com/ForgeHub-Team/ForgeHub.git" 
+                            href="https://github.com/HseinKt/GyMind.git" 
                             target="_blank" 
                             rel="noopener noreferrer" 
                             className="gymind-link-card glass-card"
